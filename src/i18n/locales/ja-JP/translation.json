@@ -1,25 +1,25 @@
 {
   "changeNotes": {
-    "viewCommits": "View Commits on GitHub"
+    "viewCommits": "GitHubでコミットを見る"
   },
   "updatedToast": {
-    "message": "Updated to v{version}",
-    "seeChanges": "See what changed",
-    "setting": "Show what changed after an update",
-    "settingDesc": "The first time the app starts on a new version, show a short notice with a link to the changelog."
+    "message": "v{version}に更新されました",
+    "seeChanges": "変更内容を確認",
+    "setting": "更新後に変更内容を表示する",
+    "settingDesc": "新バージョンへの更新後、初回起動時に変更履歴へのリンクを含む通知を表示します。"
   },
   "app": {
     "error": {
-      "title": "Something went wrong",
-      "description": "TTML Tool ran into an error.",
-      "checkDevTools": "Details are in the developer tools.",
-      "saveLyrics": "Try saving your lyrics",
-      "tryRestart": "Try reloading the app",
-      "details": "Error details:"
+      "title": "問題が発生しました",
+      "description": "TTML Toolでエラーが発生しました。",
+      "checkDevTools": "詳細は開発者ツールを確認してください。",
+      "saveLyrics": "歌詞を保存してみてください",
+      "tryRestart": "アプリを再読み込みしてみてください",
+      "details": "エラーの詳細:"
     },
     "update": {
-      "updateAvailable": "Update available: {version}",
-      "installError": "Error when installing update"
+      "updateAvailable": "新しいバージョンが利用可能です: {version}",
+      "installError": "更新中にエラーが発生しました"
     },
     "empty": {
       "title": "No lyric lines",
