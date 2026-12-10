@@ -22,64 +22,64 @@
       "installError": "更新中にエラーが発生しました"
     },
     "empty": {
-      "title": "No lyric lines",
-      "description": "Add lines from the ribbon above, or open or import lyrics from the File menu."
+      "title": "歌詞がありません",
+      "description": "上部のリボンから歌詞の行を追加するか、ファイルメニューから歌詞ファイルを開くもしくはインポートしてください。"
     },
     "window": {
-      "minimize": "Minimize window",
-      "maximize": "Maximize window",
-      "restore": "Restore window",
-      "close": "Close window"
+      "minimize": "ウィンドウを最小化",
+      "maximize": "ウィンドウを最大化",
+      "restore": "ウィンドウを元のサイズに戻す",
+      "close": "ウィンドウを閉じる"
     }
   },
   "onlineImport": {
-    "noLyricsLabel": "No lyrics available for this track."
+    "noLyricsLabel": "この楽曲に利用可能な歌詞がありません。"
   },
   "preview": {
-    "untimedLines": "{count, plural, one {# line has no timing yet} other {# lines have no timing yet}}",
-    "jumpToUntimed": "Time the first untimed line"
+    "untimedLines": "{count, plural, other {#行の歌詞がまだ同期されていません}}",
+    "jumpToUntimed": "未同期の行へ移動"
   },
   "previewProblems": {
-    "count": "{count, plural, one {# word has a timing problem} other {# words have timing problems}}",
-    "jump": "Select the first one",
-    "untimed": "No timing in a timed line",
-    "untimedLine": "Not synced yet",
-    "endsBeforeStart": "Ends before it starts",
-    "startsBeforeLine": "Starts before its line",
-    "endsAfterLine": "Ends after its line"
+    "count": "{count, plural, other {#個の単語にタイミングの問題があります}}",
+    "jump": "問題箇所へ移動",
+    "untimed": "同期済みの行に未同期の単語があります",
+    "untimedLine": "未同期",
+    "endsBeforeStart": "終了時刻が開始時刻より前です",
+    "startsBeforeLine": "開始時刻が行の開始時刻より前です",
+    "endsAfterLine": "終了時刻が行の終了時刻より後です"
   },
   "beginnerGuide": {
     "empty": {
-      "open": "Open lyrics file",
-      "start": "Start guide",
-      "import": "Import lyrics"
+      "open": "歌詞ファイルを開く",
+      "start": "ガイドを始める",
+      "import": "歌詞をインポートする"
     },
     "welcome": {
-      "open": "Open lyrics file",
-      "title": "Make your first synced TTML",
-      "description": "The guide stays with you, opens the right tools, and waits until each required task is actually complete.",
-      "own": "Guide me through my first TTML",
-      "skip": "Skip for now"
+      "open": "歌詞ファイルを開く",
+      "title": "初めての同期済みTTMLを作成する",
+      "description": "ガイドがあなたの作業をサポートし、必要なツールを開きます。各ステップの作業が完了すると、次のステップに進めます。",
+      "own": "ガイドに沿ってTTMLを作成する",
+      "skip": "今はスキップ"
     },
     "sync": {
-      "wordProgress": "{timed} / {total} words timed",
-      "open": "Open Time mode"
+      "wordProgress": "{timed} / {total} 単語の同期が完了",
+      "open": "Timeモードを開く"
     },
-    "menu": "Start guide",
-    "restore": "Show guide",
-    "progress": "Step {current} of {total}",
-    "tuck": "Tuck",
-    "exit": "Exit guide",
+    "menu": "ガイドを開始",
+    "restore": "ガイドを表示",
+    "progress": "ステップ {current} / {total}",
+    "tuck": "折りたたむ",
+    "exit": "ガイドを終了",
     "beforeStart": {
-      "title": "Before you start:",
-      "text": "You can change how the editor looks to suit you. Click below to open the settings. Try the simple layout, or switch to the advanced layout for full control.",
-      "link": "Customize editor appearance"
+      "title": "あなたのキャリアを始める前に:",
+      "text": "エディターの外観を好みに合わせて変更できます。下のリンクから設定を開き、シンプルなレイアウトを試したり、より細かく操作できる詳細レイアウトに切り替えたりできます。",
+      "link": "エディターの外観をカスタマイズ"
     },
     "status": {
-      "complete": "Done. The tool detected that this step is complete."
+      "complete": "このステップの作業が完了しました。"
     },
-    "readMore": "Full guide",
-    "continue": "Continue",
+    "readMore": "完全版ガイド",
+    "continue": "次へ",
     "review": {
       "confirm": "I checked the lyrics"
     },
