@@ -1,6 +1,6 @@
 {
   "changeNotes": {
-    "viewCommits": "GitHubでコミットを見る"
+    "viewCommits": "GitHubでコミットを確認"
   },
   "updatedToast": {
     "message": "v{version}に更新されました",
@@ -51,14 +51,14 @@
   "beginnerGuide": {
     "empty": {
       "open": "歌詞ファイルを開く",
-      "start": "ガイドを始める",
+      "start": "ガイドを開始",
       "import": "歌詞をインポートする"
     },
     "welcome": {
       "open": "歌詞ファイルを開く",
       "title": "初めての同期済みTTMLを作成する",
       "description": "ガイドがあなたの作業をサポートし、必要なツールを開きます。各ステップの作業が完了すると、次のステップに進めます。",
-      "own": "ガイドに沿ってTTMLを作成する",
+      "own": "ガイドに沿ってTTMLを作成",
       "skip": "今はスキップ"
     },
     "sync": {
@@ -71,7 +71,7 @@
     "tuck": "折りたたむ",
     "exit": "ガイドを終了",
     "beforeStart": {
-      "title": "あなたのキャリアを始める前に:",
+      "title": "歌詞の同期を始める前に",
       "text": "エディターの外観を好みに合わせて変更できます。下のリンクから設定を開き、シンプルなレイアウトを試したり、より細かく操作できる詳細レイアウトに切り替えたりできます。",
       "link": "エディターの外観をカスタマイズ"
     },
@@ -81,41 +81,41 @@
     "readMore": "完全版ガイド",
     "continue": "次へ",
     "review": {
-      "confirm": "I checked the lyrics"
+      "confirm": "歌詞を確認しました"
     },
     "test": {
-      "open": "Open testing steps"
+      "open": "テスト手順を表示"
     },
     "audio": {
-      "choose": "Choose audio"
+      "choose": "音源を選択"
     },
     "songwriters": {
-      "open": "Open metadata"
+      "open": "メタデータを開く"
     },
     "export": {
-      "save": "Save TTML"
+      "save": "TTMLを保存"
     },
     "genius": {
-      "title": "Create a Genius access token",
-      "step1": "1. Open Genius API Clients and sign in.",
-      "step2": "2. Select New API Client, give it any recognizable app name, and fill the required app website field.",
-      "step3": "3. Save the client, then select Generate Access Token.",
-      "step4": "4. Copy the Client Access Token, not the Client ID or Client Secret.",
-      "reuse": "The tool stores this token locally and reuses it for lyric imports and songwriter lookup.",
-      "openPortal": "Open Genius API Clients",
-      "paste": "Paste token in Genius import"
+      "title": "Geniusのアクセストークンを作成",
+      "step1": "1. Genius API Clientsを開き、ログインします。",
+      "step2": "2. New API Clientを選択し、認識しやすい名前とアプリのWebサイトURLを入力します。",
+      "step3": "3. クライアントを保存し、Generate Access Tokenを選択します。",
+      "step4": "4. Client Access Tokenをコピーします。Client IDやClient Secretではないことに注意してください。",
+      "reuse": "このトークンはローカルに保存され、今後の歌詞のインポートや作詞・作曲者の検索に利用されます。",
+      "openPortal": "Genius API Clientsを開く",
+      "paste": "Geniusインポート画面でトークンを貼り付け"
     },
-    "finish": "Finish guide",
+    "finish": "ガイドを完了",
     "steps": {
       "intro": {
-        "title": "Read the full guide first",
-        "description": "This built-in guide is a hands-on companion to the full TTML guide. Read the full guide for the concepts, then keep this panel open while you apply them in the editor.",
-        "waiting": "Read the full guide, then continue when you are ready to begin."
+        "title": "はじめに完全版ガイドを読む",
+        "description": "この内蔵ガイドは、完全版ガイドに沿って実際に作業するための補助ガイドです。完全版ガイドで基本的な仕組みを理解し、エディターで実践してください。",
+        "waiting": "完全版ガイドを読み、準備ができたら次へ進んでください。"
       },
       "audio": {
-        "title": "Import the song",
-        "description": "Choose the exact recording you are making lyrics for. The guide will continue once the audio finishes loading.",
-        "waiting": "Use “Choose audio” below, then wait for loading to finish."
+        "title": "音源をインポート",
+        "description": "歌詞を作成する対象の音源を選択してください。音源の読み込みが完了すると、このステップが完了します。",
+        "waiting": "下の「音源を選択」から音源を選び、読み込みが完了するまでお待ちください。"
       },
       "lyrics": {
         "title": "Import the lyrics",
